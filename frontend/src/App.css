@@ -1,0 +1,13 @@
+.container {
+  text-align: center;
+  font-family: Arial;
+}
+
+h1 {
+  color: white;
+  font-size: 35px;
+}
+
+body {
+  background-color: #1e1e1e; 
+}
