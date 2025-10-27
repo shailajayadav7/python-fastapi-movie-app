@@ -3,8 +3,18 @@ from .models import Movie
 from .database import session, engine
 from . import database_models
 from sqlalchemy.orm import Session
+from fastapi.middleware.cors import CORSMiddleware
 
 app = FastAPI()
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
 
 database_models.Base.metadata.create_all(bind=engine)
 
